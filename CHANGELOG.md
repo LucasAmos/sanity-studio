@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.27.14](https://github.com/LucasAmos/sanity-studio/compare/1.27.13...1.27.14) (2026-11-28)
+
+### Chores
+
+* **deps:** bump the all group across 1 directory with 9 updates ([c85d0b2](https://github.com/LucasAmos/sanity-studio/commit/c85d0b25631cfc2b6a152f9a36025e48b32da467))
+
+### Continuous Integration
+
+* **validate:** remove validation commenting ([b9372c2](https://github.com/LucasAmos/sanity-studio/commit/b9372c27fb76f170b75c83ec14944341cc4d92fd))
+
 ## [1.27.13](https://github.com/LucasAmos/sanity-studio/compare/1.27.12...1.27.13) (2026-11-19)
 
 ### Chores
