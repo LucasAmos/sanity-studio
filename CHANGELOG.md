@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.27.18](https://github.com/LucasAmos/sanity-studio/compare/1.27.17...1.27.18) (2026-12-07)
+
+### Chores
+
+* **deps:** bump the all group with 6 updates ([f1c6024](https://github.com/LucasAmos/sanity-studio/commit/f1c60241d702a229eee4fe005d6558f835abb7db))
+
 ## [1.27.17](https://github.com/LucasAmos/sanity-studio/compare/1.27.16...1.27.17) (2026-12-04)
 
 ### Chores
