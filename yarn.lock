@@ -3654,17 +3654,17 @@ __metadata:
     "@fortawesome/react-fontawesome": "npm:^3.5.0"
     "@release-it/conventional-changelog": "npm:^12.0.2"
     "@sanity/eslint-config-studio": "npm:^7.0.0"
-    "@sanity/vision": "npm:6.26.0"
+    "@sanity/vision": "npm:6.27.0"
     "@types/react": "npm:^19.3.3"
     eslint: "npm:^10.16.0"
-    prettier: "npm:3.10.1"
+    prettier: "npm:3.10.2"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     release-it: "npm:^19.2.4"
-    sanity: "npm:6.26.0"
+    sanity: "npm:6.27.0"
     styled-components: "npm:^6.7.0"
     typescript: "npm:^7.0.2"
-    vite: "npm:^8.4.0"
+    vite: "npm:^8.4.1"
     vitest: "npm:^5.1.2"
   peerDependencies:
     "@types/react": ^19.3.3
@@ -5373,9 +5373,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sanity/access-ui@npm:6.26.0":
-  version: 6.26.0
-  resolution: "@sanity/access-ui@npm:6.26.0"
+"@sanity/access-ui@npm:6.27.0":
+  version: 6.27.0
+  resolution: "@sanity/access-ui@npm:6.27.0"
   dependencies:
     "@sanity/client": "npm:^8.17.0"
     "@sanity/icons": "npm:^5.4.0"
@@ -5385,7 +5385,7 @@ __metadata:
     ui5: "npm:@sanity/ui@5.0.0-alpha.28"
   peerDependencies:
     react: ^19.2.2
-  checksum: 10c0/7f09db01da949e7b76e16fba25f36b302e5f966f4cd63ab5f3a04be89cd62c003c854c986455798296385311a5aaa44b4c8c5f2024a4ab965e1d39c2a28c7457
+  checksum: 10c0/e3af2cbc05abf9a733999c13cdb3ec7e0f20b27f778e0bd216f7580ed297ff77191b44f65671bcac4bdef6fd8a6b13b555119c365a87e20a4f38ba60adf47632
   languageName: node
   linkType: hard
 
@@ -5860,12 +5860,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sanity/diff@npm:6.26.0":
-  version: 6.26.0
-  resolution: "@sanity/diff@npm:6.26.0"
+"@sanity/diff@npm:6.27.0":
+  version: 6.27.0
+  resolution: "@sanity/diff@npm:6.27.0"
   dependencies:
     "@sanity/diff-match-patch": "npm:^3.2.1"
-  checksum: 10c0/d9a5b4f4408abc975333d579a3dd6f2b5e19eb4683ceb654de4770449e7a37323f9a413f1c7f7f8c3073598f14cd021f7bdd1a01a11a3d06466cedcf6ca181f0
+  checksum: 10c0/0e5a634c02e44f8abca0a48f8b4e628da200fa77a87db23ff1d6824d65712800364596487eb735bcd4977c8e7c004c1c0d22ab7bc27fc446be403173cdce8bd0
   languageName: node
   linkType: hard
 
@@ -6106,16 +6106,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sanity/mutator@npm:6.26.0":
-  version: 6.26.0
-  resolution: "@sanity/mutator@npm:6.26.0"
+"@sanity/mutator@npm:6.27.0":
+  version: 6.27.0
+  resolution: "@sanity/mutator@npm:6.27.0"
   dependencies:
     "@sanity/diff-match-patch": "npm:^3.2.1"
-    "@sanity/types": "npm:6.26.0"
+    "@sanity/types": "npm:6.27.0"
     "@sanity/uuid": "npm:^3.0.3"
     dequal: "npm:^2.0.3"
     obug: "npm:^3.0.0"
-  checksum: 10c0/7465db1db02a485b98bde4ba4ab3b8b977365aba7d048c1ce287f4ac3ccdc2d6e498bd96b3bfe568a2c99677c2898e8de7be6fdab1d10b9114b09ab0b3985ecd
+  checksum: 10c0/a0002032c0bb2c1dfae961ed30df833b44d3ae2205bcfcfa391f0f5e8f5c683d6907a443e23ff2d2e059697ac9233008f04c6b0d1792034ff49442b84ee73fd0
   languageName: node
   linkType: hard
 
@@ -6233,6 +6233,24 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@sanity/schema@npm:6.27.0":
+  version: 6.27.0
+  resolution: "@sanity/schema@npm:6.27.0"
+  dependencies:
+    "@sanity/descriptors": "npm:^1.3.0"
+    "@sanity/generate-help-url": "npm:^4.0.0"
+    "@sanity/types": "npm:6.27.0"
+    arrify: "npm:^3.0.0"
+    dequal: "npm:^2.0.3"
+    get-it: "npm:^9.7.0"
+    groq-js: "npm:^2.0.4"
+    humanize-list: "npm:^1.0.1"
+    leven: "npm:^4.1.0"
+    lodash-es: "npm:^4.18.1"
+  checksum: 10c0/2007242ba5e3ae34611f55151f1129e30b92873c951d63f880e4e2e823525efec359826344ab41d78ea40cd4081369c86c385ba2fc6835eb0a08c0259f968f6f
+  languageName: node
+  linkType: hard
+
 "@sanity/schema@npm:^6.24.0":
   version: 6.25.0
   resolution: "@sanity/schema@npm:6.25.0"
@@ -6270,14 +6288,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sanity/sdk-react@npm:^3.18.0":
-  version: 3.18.0
-  resolution: "@sanity/sdk-react@npm:3.18.0"
+"@sanity/sdk-react@npm:^3.19.0":
+  version: 3.19.0
+  resolution: "@sanity/sdk-react@npm:3.19.0"
   dependencies:
     "@module-federation/runtime": "npm:^2.9.4"
     "@sanity/client": "npm:^8.17.0"
     "@sanity/message-protocol": "npm:^0.24.0"
-    "@sanity/sdk": "npm:3.18.0"
+    "@sanity/sdk": "npm:3.19.0"
     "@sanity/types": "npm:^6.25.0"
     react-compiler-runtime: "npm:^1.0.0"
     react-error-boundary: "npm:^6.1.6"
@@ -6285,7 +6303,7 @@ __metadata:
   peerDependencies:
     react: ^19.2.0
     react-dom: ^19.2.0
-  checksum: 10c0/43bb232740516cc2400f3dd6f585b0222311e3029fa63267bae19866a074b4182061fc13b48f6cbccdca6063b6638b6d3824526988823244471418513563207a
+  checksum: 10c0/269d5cff8ea48f74d26ffa85be4b344bd8a0c7c3f994e82de6cf5bc7eab5d7dbaadf04da62839addbaf0d3d9d1b23fbddab0796eea4789fa8113dde33820784f
   languageName: node
   linkType: hard
 
@@ -6315,9 +6333,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sanity/sdk@npm:3.18.0, @sanity/sdk@npm:^3.18.0":
-  version: 3.18.0
-  resolution: "@sanity/sdk@npm:3.18.0"
+"@sanity/sdk@npm:3.19.0, @sanity/sdk@npm:^3.19.0":
+  version: 3.19.0
+  resolution: "@sanity/sdk@npm:3.19.0"
   dependencies:
     "@sanity/bifur-client": "npm:^2.0.2"
     "@sanity/client": "npm:^8.17.0"
@@ -6332,12 +6350,12 @@ __metadata:
     "@sanity/telemetry": "npm:^1.1.0"
     "@sanity/types": "npm:^6.25.0"
     "@sentry/browser": "npm:^11.20.0"
-    groq: "npm:^6.25.0"
+    groq: "npm:^6.27.0"
     groq-js: "npm:^2.0.4"
     reselect: "npm:^5.3.0"
     rxjs: "npm:^7.8.2"
     zustand: "npm:^5.1.0"
-  checksum: 10c0/7dd0f6efafca9a37f40774e1ba56d0f24e2ab4b0aea7aaa6c5b6e65499e3a0db4b14bc017a1ce80424dd3761ab98f91292065ce636770ceaa5e505f46ded3c33
+  checksum: 10c0/96b127295e77208e5bd1cd93623d70430ad3a7765b9d5af61d80e752b03ced2710a768e6389bb5541e61fdd4e89b0c6444d674071076581a32e74a9b0b6459da
   languageName: node
   linkType: hard
 
@@ -6440,6 +6458,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@sanity/types@npm:6.27.0":
+  version: 6.27.0
+  resolution: "@sanity/types@npm:6.27.0"
+  dependencies:
+    "@sanity/client": "npm:^8.17.0"
+    "@sanity/media-library-types": "npm:^1.8.0"
+  peerDependencies:
+    "@types/react": "*"
+  checksum: 10c0/2aff7969ca4a2d36d1223167e1fa8cac9380e8b92ff9744d54c030ca3ca9af6ba672d0f5abc3775a67f1049ba4e17793ba048d64f9e364a5a9d056a0414ca167
+  languageName: node
+  linkType: hard
+
 "@sanity/types@npm:^6.15.0":
   version: 6.20.0
   resolution: "@sanity/types@npm:6.20.0"
@@ -6512,6 +6542,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@sanity/util@npm:6.27.0":
+  version: 6.27.0
+  resolution: "@sanity/util@npm:6.27.0"
+  dependencies:
+    "@date-fns/tz": "npm:^1.5.0"
+    "@date-fns/utc": "npm:^2.1.1"
+    "@sanity/client": "npm:^8.17.0"
+    "@sanity/types": "npm:6.27.0"
+    date-fns: "npm:^4.4.0"
+    get-it: "npm:^9.7.0"
+    rxjs: "npm:^7.8.2"
+  checksum: 10c0/6dec89e7984e74c29b5b6450fb7af52f4cfbdbdbb8b05012cc051a9df6f3f258e425043a6cd6b602f8dc4fb55e5f7823d9f5b3e8bcb3878a426ff2d1179218aa
+  languageName: node
+  linkType: hard
+
 "@sanity/util@npm:^6.15.0":
   version: 6.16.0
   resolution: "@sanity/util@npm:6.16.0"
@@ -6536,7 +6581,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sanity/validation@npm:6.26.0, @sanity/validation@npm:^6.25.0":
+"@sanity/validation@npm:6.27.0":
+  version: 6.27.0
+  resolution: "@sanity/validation@npm:6.27.0"
+  dependencies:
+    "@sanity/client": "npm:^8.17.0"
+    "@sanity/id-utils": "npm:^2.0.0"
+    "@sanity/schema": "npm:6.27.0"
+    "@sanity/types": "npm:6.27.0"
+    "@sanity/util": "npm:6.27.0"
+    dequal: "npm:^2.0.3"
+    i18next: "npm:^26.7.2"
+    lodash-es: "npm:^4.18.1"
+    rxjs: "npm:^7.8.2"
+  checksum: 10c0/d1540366fe26f8e021510ccde18c793efa6f48ad7499cf5e1ebe92e42fc81caf70a37b3f885a6275091df70f0666b9d10c2beccb380c5428e74a76c16c11fa0a
+  languageName: node
+  linkType: hard
+
+"@sanity/validation@npm:^6.25.0":
   version: 6.26.0
   resolution: "@sanity/validation@npm:6.26.0"
   dependencies:
@@ -6553,9 +6615,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sanity/vision@npm:6.26.0":
-  version: 6.26.0
-  resolution: "@sanity/vision@npm:6.26.0"
+"@sanity/vision@npm:6.27.0":
+  version: 6.27.0
+  resolution: "@sanity/vision@npm:6.27.0"
   dependencies:
     "@codemirror/autocomplete": "npm:^6.20.4"
     "@codemirror/commands": "npm:^6.11.2"
@@ -6587,8 +6649,8 @@ __metadata:
     use-effect-event: "npm:^2.0.4"
   peerDependencies:
     react: ^19.2.2
-    sanity: ^6.26.0
-  checksum: 10c0/34ca614fc97d35d0ec3737295ce6ec38d6c5399b41d351ee70a2ccad96671e1ac495a81ebf6084408d2ac8ca570a76b6657cab3c768ab6622824fd271a464f51
+    sanity: ^6.27.0
+  checksum: 10c0/257c61fe5a94ccb72bb20e5b1245f7098476908c0b1f75199c41f6796010398726a5ebf915b799de54108dc14af69bfd672d85c7c72def8e0c367e6d274d36d0
   languageName: node
   linkType: hard
 
@@ -7987,15 +8049,15 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "app-feedback@workspace:apps/app-feedback"
   dependencies:
-    "@sanity/sdk": "npm:^3.18.0"
-    "@sanity/sdk-react": "npm:^3.18.0"
+    "@sanity/sdk": "npm:^3.19.0"
+    "@sanity/sdk-react": "npm:^3.19.0"
     "@sanity/ui": "npm:^4.4.14"
     "@types/jest": "npm:^30.0.0"
     "@types/react": "npm:^19.3.3"
     jest: "npm:^30.5.2"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
-    sanity: "npm:6.26.0"
+    sanity: "npm:6.27.0"
     styled-components: "npm:^6.7.0"
     typescript: "npm:^7.0.2"
   languageName: unknown
@@ -8005,15 +8067,15 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "app-test@workspace:apps/app-test"
   dependencies:
-    "@sanity/sdk": "npm:^3.18.0"
-    "@sanity/sdk-react": "npm:^3.18.0"
+    "@sanity/sdk": "npm:^3.19.0"
+    "@sanity/sdk-react": "npm:^3.19.0"
     "@sanity/ui": "npm:^4.4.14"
     "@types/jest": "npm:^30.0.0"
     "@types/react": "npm:^19.3.3"
     jest: "npm:^30.5.2"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
-    sanity: "npm:6.26.0"
+    sanity: "npm:6.27.0"
     styled-components: "npm:^6.7.0"
     typescript: "npm:^7.0.2"
   languageName: unknown
@@ -11015,6 +11077,13 @@ __metadata:
   version: 6.25.0
   resolution: "groq@npm:6.25.0"
   checksum: 10c0/e017f46d0bd7cbe1649f627707f9adb9e55eac57f0fbc3887cc81fdd73fc366dec264a49ba0e38171fb90a4c411f9f624490b460ab46ee88741788da70ecf440
+  languageName: node
+  linkType: hard
+
+"groq@npm:^6.27.0":
+  version: 6.27.0
+  resolution: "groq@npm:6.27.0"
+  checksum: 10c0/07c1b0b0380264f6160344797dc377c5c60b6c9785744da2c33ae4abd730cecf441f41b4bb26b5041928f0a171b55b8a90bbde5707a7cc5b6c5d999b6afdc6de
   languageName: node
   linkType: hard
 
@@ -14236,7 +14305,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:^8.5.33":
+"postcss@npm:^8.5.33, postcss@npm:^8.5.34":
   version: 8.5.34
   resolution: "postcss@npm:8.5.34"
   dependencies:
@@ -14268,12 +14337,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:3.10.1":
-  version: 3.10.1
-  resolution: "prettier@npm:3.10.1"
+"prettier@npm:3.10.2":
+  version: 3.10.2
+  resolution: "prettier@npm:3.10.2"
   bin:
     prettier: bin/prettier.cjs
-  checksum: 10c0/e8c03ea575a30e15afa75a3700e94609050502980d7c906374aea4cf623eef4dce0816100126207e675cc1ed54b7dfce60f02dbee8d61ec27dc69ce5df6c3723
+  checksum: 10c0/827f6f739cf44e9fda5ac2da2cb7da16687c236d92faefa6a4b7d655a6785b5f9d73b319567c4ef8c4626778a8b6a773f2324731b8f1391db83fdb808034b1dc
   languageName: node
   linkType: hard
 
@@ -14948,7 +15017,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rolldown@npm:~1.3.2":
+"rolldown@npm:~1.3.2, rolldown@npm:~1.3.4":
   version: 1.3.4
   resolution: "rolldown@npm:1.3.4"
   dependencies:
@@ -15093,9 +15162,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"sanity@npm:6.26.0":
-  version: 6.26.0
-  resolution: "sanity@npm:6.26.0"
+"sanity@npm:6.27.0":
+  version: 6.27.0
+  resolution: "sanity@npm:6.27.0"
   dependencies:
     "@algorithm.ts/lcs": "npm:^4.0.6"
     "@date-fns/tz": "npm:^1.5.0"
@@ -15120,14 +15189,14 @@ __metadata:
     "@portabletext/to-html": "npm:^6.0.0"
     "@portabletext/toolkit": "npm:^6.1.1"
     "@rexxars/react-json-inspector": "npm:^9.0.1"
-    "@sanity/access-ui": "npm:6.26.0"
+    "@sanity/access-ui": "npm:6.27.0"
     "@sanity/asset-utils": "npm:^2.3.0"
     "@sanity/bifur-client": "npm:^3.0.1"
     "@sanity/cli": "npm:^8.37.0"
     "@sanity/client": "npm:^8.17.0"
     "@sanity/color": "npm:^3.0.9"
     "@sanity/comlink": "npm:^4.0.3"
-    "@sanity/diff": "npm:6.26.0"
+    "@sanity/diff": "npm:6.27.0"
     "@sanity/diff-match-patch": "npm:^3.2.1"
     "@sanity/diff-patch": "npm:^7.0.0"
     "@sanity/eventsource": "npm:^5.0.4"
@@ -15140,19 +15209,19 @@ __metadata:
     "@sanity/message-protocol": "npm:^0.24.0"
     "@sanity/migrate": "npm:^8.0.5"
     "@sanity/mutate": "npm:^0.18.4"
-    "@sanity/mutator": "npm:6.26.0"
+    "@sanity/mutator": "npm:6.27.0"
     "@sanity/presentation-comlink": "npm:^2.2.3"
     "@sanity/preview-url-secret": "npm:^4.1.5"
     "@sanity/prism-groq": "npm:^1.1.2"
-    "@sanity/schema": "npm:6.26.0"
+    "@sanity/schema": "npm:6.27.0"
     "@sanity/sdk": "npm:^3.17.0"
     "@sanity/sdk-react": "npm:^3.17.0"
     "@sanity/telemetry": "npm:^1.1.0"
-    "@sanity/types": "npm:6.26.0"
+    "@sanity/types": "npm:6.27.0"
     "@sanity/ui": "npm:^4.4.14"
-    "@sanity/util": "npm:6.26.0"
+    "@sanity/util": "npm:6.27.0"
     "@sanity/uuid": "npm:^3.0.3"
-    "@sanity/validation": "npm:6.26.0"
+    "@sanity/validation": "npm:6.27.0"
     "@sentry/react": "npm:^11.20.0"
     "@tanstack/react-virtual": "npm:^3.14.28"
     "@xstate/react": "npm:^6.1.0"
@@ -15211,7 +15280,7 @@ __metadata:
     styled-components: ^6.1.15
   bin:
     sanity: ./bin/sanity
-  checksum: 10c0/9ea7d50d9c4f1aaf8c1b1887a20582c146b3840f67dbea745fa21bf30bb72a8166a731c3d4ae63972a270a741c1d620c6b99f2aaf87e741cf045d36ae3d68459
+  checksum: 10c0/1f010f9ea50c8846be22dc7aff1c4351116bc4732d55036285fdbad5d99206d1b94718f1e0e81f9e418099f3a61d4ba74ba8ccaec8079241355823fcb964ab08
   languageName: node
   linkType: hard
 
@@ -16884,6 +16953,66 @@ __metadata:
   bin:
     vite: bin/vite.js
   checksum: 10c0/83ecc5487e05d47b6aec83d5edd59e11ff476ec185a7c1093c4a1f690c4c2d82a90d0800e9c09af192430ed7b2eed9812daa4923f7210eca1eaf3b24803eb0af
+  languageName: node
+  linkType: hard
+
+"vite@npm:^8.4.1":
+  version: 8.4.1
+  resolution: "vite@npm:8.4.1"
+  dependencies:
+    fsevents: "npm:~2.3.3"
+    lightningcss: "npm:^1.33.0"
+    napi-windows-process-start-time: "npm:^0.1.0"
+    picomatch: "npm:^4.0.7"
+    postcss: "npm:^8.5.34"
+    rolldown: "npm:~1.3.4"
+    tinyglobby: "npm:^0.2.17"
+  peerDependencies:
+    "@types/node": ^20.19.0 || >=22.12.0
+    "@vitejs/devtools": ^0.7.1 || ^0.8.0
+    esbuild: ^0.27.0 || ^0.28.0
+    jiti: ">=1.21.0"
+    less: ^4.0.0
+    sass: ^1.70.0
+    sass-embedded: ^1.70.0
+    stylus: ">=0.54.8"
+    sugarss: ^5.0.0
+    terser: ^5.16.0
+    tsx: ^4.8.1
+    yaml: ^2.4.2
+  dependenciesMeta:
+    fsevents:
+      optional: true
+    napi-windows-process-start-time:
+      optional: true
+  peerDependenciesMeta:
+    "@types/node":
+      optional: true
+    "@vitejs/devtools":
+      optional: true
+    esbuild:
+      optional: true
+    jiti:
+      optional: true
+    less:
+      optional: true
+    sass:
+      optional: true
+    sass-embedded:
+      optional: true
+    stylus:
+      optional: true
+    sugarss:
+      optional: true
+    terser:
+      optional: true
+    tsx:
+      optional: true
+    yaml:
+      optional: true
+  bin:
+    vite: bin/vite.js
+  checksum: 10c0/f145f5b14fd70e10e6b748394c399b3768de13a04cdc0a14ad570a083c3a0969156530382118a2bfc6f8b0130ca17512e54471c5b10f49f3a7c62db23519c7b1
   languageName: node
   linkType: hard
 
