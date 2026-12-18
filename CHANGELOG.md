@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.27.23](https://github.com/LucasAmos/sanity-studio/compare/1.27.22...1.27.23) (2026-12-18)
+
+### Chores
+
+* **deps-dev:** bump vite from 8.4.3 to 8.4.4 in the all group ([0802c80](https://github.com/LucasAmos/sanity-studio/commit/0802c80ce791dfffe4f84605bf1d6317c50b84aa))
+
 ## [1.27.22](https://github.com/LucasAmos/sanity-studio/compare/1.27.21...1.27.22) (2026-12-17)
 
 ### Chores
