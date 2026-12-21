@@ -15,16 +15,16 @@
     "sanity"
   ],
   "dependencies": {
-    "@sanity/sdk": "^3.21.0",
-    "@sanity/sdk-react": "^3.21.0",
+    "@sanity/sdk": "^3.22.0",
+    "@sanity/sdk-react": "^3.22.0",
     "@sanity/ui": "^4.4.16",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "styled-components": "^6.7.0"
   },
   "devDependencies": {
-    "@sanity/sdk": "^3.21.0",
-    "@sanity/sdk-react": "^3.21.0",
+    "@sanity/sdk": "^3.22.0",
+    "@sanity/sdk-react": "^3.22.0",
     "@sanity/ui": "^4.4.16",
     "@types/jest": "^30.0.0",
     "@types/react": "^19.3.4",
@@ -33,6 +33,6 @@
     "react-dom": "^19.3.1",
     "sanity": "6.28.2",
     "styled-components": "^6.7.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
