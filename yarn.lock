@@ -2457,6 +2457,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@floating-ui/core@npm:^1.8.1":
+  version: 1.8.1
+  resolution: "@floating-ui/core@npm:1.8.1"
+  dependencies:
+    "@floating-ui/utils": "npm:^0.2.13"
+  checksum: 10c0/62b7230b339a854dc66145e973d623fe31388bddb46438919fc2fed57373c0d6898ab5c112647f8e84df7a9f6356bf5593e1aca3afe2bd49f8e7f805dd30689d
+  languageName: node
+  linkType: hard
+
 "@floating-ui/dom@npm:^1.8.0":
   version: 1.8.0
   resolution: "@floating-ui/dom@npm:1.8.0"
@@ -2464,6 +2473,28 @@ __metadata:
     "@floating-ui/core": "npm:^1.8.0"
     "@floating-ui/utils": "npm:^0.2.12"
   checksum: 10c0/c32b2de7a596b69cfffa909c7028825e14f6319be1b45da529f8943c89fe16b75a49c214e800c87ded3f172353d3b99163d50072f11410488e756961b7b629cc
+  languageName: node
+  linkType: hard
+
+"@floating-ui/dom@npm:^1.8.1":
+  version: 1.8.1
+  resolution: "@floating-ui/dom@npm:1.8.1"
+  dependencies:
+    "@floating-ui/core": "npm:^1.8.1"
+    "@floating-ui/utils": "npm:^0.2.13"
+  checksum: 10c0/ca5f3e74df2778b1af3153b41ef1aa6b617b721c3fb7d0ebf9449ebf904dc17877be36f5bad3f246ebb3d84a685c749d2bb8786962185338a7dd715fd94c940c
+  languageName: node
+  linkType: hard
+
+"@floating-ui/react-dom@npm:^2.1.10":
+  version: 2.1.10
+  resolution: "@floating-ui/react-dom@npm:2.1.10"
+  dependencies:
+    "@floating-ui/dom": "npm:^1.8.1"
+  peerDependencies:
+    react: ">=16.8.0"
+    react-dom: ">=16.8.0"
+  checksum: 10c0/284f82e496daef835228000845ae45c9a8dedb2de8d6c7ea7b905324e63fbfd8e6b16610d51f23d5d738d0cea78753f3f285a74f4b2c7bad76d463296b329ff8
   languageName: node
   linkType: hard
 
@@ -2483,6 +2514,13 @@ __metadata:
   version: 0.2.12
   resolution: "@floating-ui/utils@npm:0.2.12"
   checksum: 10c0/bb910b90d56991a62011afaf5f8e0c4b7fb6dab69403f4dd17fbd6eb25560b28d533dff9791f270b4f459852e9006a1077b5d73cbedb5e34d9424afc6a828314
+  languageName: node
+  linkType: hard
+
+"@floating-ui/utils@npm:^0.2.13":
+  version: 0.2.13
+  resolution: "@floating-ui/utils@npm:0.2.13"
+  checksum: 10c0/5ffdfb0ccf34e078fb255fda8a424dd88f2e1e22fd626ea61a624056eaa669e17b62a5288c9919ba0f30a1807cd499d1648c2b3a5e0fa07c241639ff3e27836e
   languageName: node
   linkType: hard
 
@@ -6777,6 +6815,27 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@sanity/ui@npm:^4.4.17":
+  version: 4.4.17
+  resolution: "@sanity/ui@npm:4.4.17"
+  dependencies:
+    "@floating-ui/react-dom": "npm:^2.1.10"
+    "@sanity/color": "npm:^3.0.9"
+    "@sanity/icons": "npm:^5.4.1"
+    clsx: "npm:^2.1.1"
+    csstype: "npm:3.2.3"
+    motion: "npm:^15.0.3"
+    react-is: "npm:^19.3.1"
+    react-refractor: "npm:^4.0.0"
+    use-effect-event: "npm:^2.0.4"
+  peerDependencies:
+    react: ^19.2
+    react-dom: ^19.2
+    styled-components: ^6.1 || ^7.0.0-0
+  checksum: 10c0/3e9714870c8c62b15f0beaca0353cf6554ed35cc4b088bbca22fea0602d93d3aff9824ee82e61b883e82ee3eed52bd5a63be6dac1886e62220dd09efe04e7db9
+  languageName: node
+  linkType: hard
+
 "@sanity/util@npm:6.28.2":
   version: 6.28.2
   resolution: "@sanity/util@npm:6.28.2"
@@ -8345,7 +8404,7 @@ __metadata:
   dependencies:
     "@sanity/sdk": "npm:^3.22.0"
     "@sanity/sdk-react": "npm:^3.22.0"
-    "@sanity/ui": "npm:^4.4.16"
+    "@sanity/ui": "npm:^4.4.17"
     "@types/jest": "npm:^30.0.0"
     "@types/react": "npm:^19.3.4"
     jest: "npm:^30.5.2"
@@ -8363,7 +8422,7 @@ __metadata:
   dependencies:
     "@sanity/sdk": "npm:^3.22.0"
     "@sanity/sdk-react": "npm:^3.22.0"
-    "@sanity/ui": "npm:^4.4.16"
+    "@sanity/ui": "npm:^4.4.17"
     "@types/jest": "npm:^30.0.0"
     "@types/react": "npm:^19.3.4"
     jest: "npm:^30.5.2"
@@ -11008,6 +11067,27 @@ __metadata:
   languageName: node
   linkType: hard
 
+"framer-motion@npm:15.0.3":
+  version: 15.0.3
+  resolution: "framer-motion@npm:15.0.3"
+  dependencies:
+    motion-dom: "npm:15.0.3"
+    motion-utils: "npm:15.0.0"
+  peerDependencies:
+    react: ^18.0.0 || ^19.0.0
+    react-dom: ^18.0.0 || ^19.0.0
+    remix: ^3.1.0
+  peerDependenciesMeta:
+    react:
+      optional: true
+    react-dom:
+      optional: true
+    remix:
+      optional: true
+  checksum: 10c0/3ed5ab67bb31d3a3542f422a6286263b6adc99950a57a425506c195d41a5f45fdca6b7bd64fb12404ab35efeac6dc5d78ab951f7fa614a8d1f3bcfc4c181a503
+  languageName: node
+  linkType: hard
+
 "fsevents@npm:~2.3.2, fsevents@npm:~2.3.3":
   version: 2.3.3
   resolution: "fsevents@npm:2.3.3"
@@ -13546,6 +13626,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"motion-dom@npm:15.0.3":
+  version: 15.0.3
+  resolution: "motion-dom@npm:15.0.3"
+  dependencies:
+    motion-utils: "npm:15.0.0"
+  checksum: 10c0/3b7aa1a03e300f83f5369e17184d2947fb394db1b528e74ea215071fd23aaddc566bc42be70ed4fa72778305bd7d1327263353576916f5a2094e2f62477d25df
+  languageName: node
+  linkType: hard
+
 "motion-utils@npm:15.0.0":
   version: 15.0.0
   resolution: "motion-utils@npm:15.0.0"
@@ -13570,6 +13659,26 @@ __metadata:
     remix:
       optional: true
   checksum: 10c0/75ff3f3faa3942e80b0c899bc6d0213b84a9d9cbad36d16c3238ea4f3b03386918e5c3ea2c8505b1da0a1ef962013eeef7b93e693fb2a72bdac18ff92399c65a
+  languageName: node
+  linkType: hard
+
+"motion@npm:^15.0.3":
+  version: 15.0.3
+  resolution: "motion@npm:15.0.3"
+  dependencies:
+    framer-motion: "npm:15.0.3"
+  peerDependencies:
+    react: ^18.0.0 || ^19.0.0
+    react-dom: ^18.0.0 || ^19.0.0
+    remix: ^3.1.0
+  peerDependenciesMeta:
+    react:
+      optional: true
+    react-dom:
+      optional: true
+    remix:
+      optional: true
+  checksum: 10c0/6abfceb7e1fa554b3d82e5c8cbd6310ed29a903a59dfdb1e7150815d6bc1805ae1f6d868fc8e9db1e6c16c687b014208eefd2c6f2778a0285063bfbc5b25e914
   languageName: node
   linkType: hard
 
