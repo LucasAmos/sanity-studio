@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.27.26](https://github.com/LucasAmos/sanity-studio/compare/1.27.25...1.27.26) (2026-12-25)
+
+### Chores
+
+* **deps:** bump @sanity/ui from 4.4.16 to 4.4.17 in the all group ([1eac628](https://github.com/LucasAmos/sanity-studio/commit/1eac6285a42b9ed05557edab4098ddd8301a6915))
+
 ## [1.27.25](https://github.com/LucasAmos/sanity-studio/compare/1.27.24...1.27.25) (2026-12-24)
 
 ### Chores
